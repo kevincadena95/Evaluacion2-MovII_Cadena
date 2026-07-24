@@ -35,7 +35,7 @@ export default function TarjetaProducto({ producto }: Props) {
 const styles = StyleSheet.create({
     tarjeta: {
         borderWidth: 1,
-        backgroundColor: 'rgb(90, 182, 87)',
+        backgroundColor: 'rgb(74, 184, 64)',
         borderRadius: 10,
         padding: 12,
         marginVertical: 6,

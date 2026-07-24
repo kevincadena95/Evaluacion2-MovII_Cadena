@@ -49,7 +49,7 @@ const [usuario, setUsuario] = useState<Usuario | null>(null)
   async function cerrarSesion() {
     const { error } = await supabase.auth.signOut({ scope: 'local' })
     Alert.alert("Sesión cerrada")
-    navigation.navigate('Login')
+    navigation.navigate('WelcomeScreen')
   }
 
   return (

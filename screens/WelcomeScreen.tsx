@@ -10,7 +10,7 @@ export default function WelcomeScreen({ navigation }: any) {
       style={styles.img}
       source={{ uri: "https://i.postimg.cc/qv3LBNjh/banco.png" }}/>
 
-      <Text style={styles.textWelcome}>Kevin Cadena</Text>
+      <Text style={styles.textWelcome}>Programa desarrollado por: Kevin Cadena</Text>
 
       <Button
         title="Login"
@@ -29,11 +29,12 @@ const styles = StyleSheet.create({
 
   img:{
     height: 300,
-    width: 300
+    width: 300,
+    
 },
 
   textWelcome: {
-    fontSize: 40,
+    fontSize: 30,
     marginBottom: 75,
     padding: 15,
     color: '#f7d201',

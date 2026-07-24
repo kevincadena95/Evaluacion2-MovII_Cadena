@@ -49,7 +49,7 @@ export const globalStyles = StyleSheet.create({
 
     tarjeta: {
         borderWidth: 1,
-        borderColor: 'white',
+        borderColor: 'blue',
         borderRadius: 10,
         padding: 10,
         marginVertical: 5,
