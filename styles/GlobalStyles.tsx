@@ -43,10 +43,21 @@ export const globalStyles = StyleSheet.create({
         borderRadius: 8,
         margin: 10,
         alignItems: 'center',
-        
+
     },
 
 
+    tarjeta: {
+        borderWidth: 1,
+        borderColor: 'white',
+        borderRadius: 10,
+        padding: 10,
+        marginVertical: 5,
+    },
+
+    contBoton: {
+        padding: 10
+    },
 
 
 

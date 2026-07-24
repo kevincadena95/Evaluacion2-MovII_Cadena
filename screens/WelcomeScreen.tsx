@@ -7,6 +7,7 @@ export default function WelcomeScreen({ navigation }: any) {
     <View style={globalStyles.contenedor}>
 
       <Image 
+      style={styles.img}
       source={{ uri: "https://i.postimg.cc/qv3LBNjh/banco.png" }}/>
 
       <Text style={styles.textWelcome}>Kevin Cadena</Text>
@@ -26,6 +27,10 @@ export default function WelcomeScreen({ navigation }: any) {
 
 const styles = StyleSheet.create({
 
+  img:{
+    height: 300,
+    width: 300
+},
 
   textWelcome: {
     fontSize: 40,
